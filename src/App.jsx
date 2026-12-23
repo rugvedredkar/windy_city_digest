@@ -8,6 +8,7 @@ import SubscribeCTA from './components/SubscribeCTA.jsx';
 import ArticlesPage from './pages/ArticlesPage.jsx';
 import EventsPage from './pages/EventsPage.jsx';
 import SubscribePage from './pages/SubscribePage.jsx';
+import AdobeDataLayer from './components/AdobeDataLayer.jsx';
 
 function HomePage() {
   return (
@@ -23,6 +24,7 @@ function HomePage() {
 export default function App() {
   return (
     <div className="app-shell">
+      <AdobeDataLayer />
       <Header />
       <main>
         <Routes>
