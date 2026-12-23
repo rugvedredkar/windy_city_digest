@@ -8,6 +8,14 @@ const PAGES = {
   "/subscribe": { name: "Windy City Digest | Subscribe", type: "subscribe" },
 };
 
+function trackPageView(attempt = 0) {
+  if (window._satellite && window._satellite.track) {
+    window._satellite.track("page_view");
+  } else if (attempt < 20) {
+    setTimeout(() => trackPageView(attempt + 1), 250);
+  }
+}
+
 export default function AdobeDataLayer() {
   const { pathname } = useLocation();
 
@@ -24,6 +32,8 @@ export default function AdobeDataLayer() {
       pageURL: window.location.href,
       referrer: document.referrer,
     };
+
+    trackPageView();
   }, [pathname]);
 
   return null;
