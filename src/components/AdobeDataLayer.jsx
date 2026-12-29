@@ -6,6 +6,7 @@ const PAGES = {
   "/articles":  { name: "Windy City Digest | Articles",  type: "articles" },
   "/events":    { name: "Windy City Digest | Events",    type: "events" },
   "/subscribe": { name: "Windy City Digest | Subscribe", type: "subscribe" },
+  "/articles/logan-square-repaving": { name: "Windy City Digest | Article | Logan Square Repaving", type: "article" },   // ← add this line
 };
 
 function trackPageView(attempt = 0) {
