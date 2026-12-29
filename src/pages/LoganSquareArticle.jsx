@@ -29,7 +29,7 @@ export default function LoganSquareArticle() {
         <p>Drivers are encouraged to use parallel side streets, and cyclists will be directed to a marked alternate path.</p>
         <p>Crews expect each phase to take about two weeks, weather permitting.</p>
       </section>
-
+        <div id="article-depth-75" style={{ height: "1px" }} aria-hidden="true"></div>
       <section style={section}>
         <h2>What happens next</h2>
         <p>A public meeting will be held before work begins, and updates will be posted weekly.</p>
